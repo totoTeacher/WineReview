@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ワイン記録</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ワイン記録">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#f3f1f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141015" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg:#f3f1f5; --surface:#fff; --field:#fff; --raised:#fff;
+  --text:#1f1720; --muted:#6a606e; --line:#e2dde6;
+  --accent:#7a1f3d; --accent-ink:#7a1f3d; --tint:#f6e8ed;
+  --star:#b7791f; --off:#d3ccd8; --danger:#b3261e;
+  /* グラスの中身の色（タイプ） */
+  --red:#7e1f36; --white:#e8d479; --rose:#ec979f; --orange:#d97f2e;
+  --sparkling:#dccf8a; --fortified:#73351a; --other:#9a93a0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:#141015; --surface:#1f1a21; --field:#282229; --raised:#3d3541;
+    --text:#f1ecf2; --muted:#aea3b2; --line:#39313c;
+    --accent:#b84a69; --accent-ink:#eb95ae; --tint:#3a222d;
+    --star:#e0a84a; --off:#4d4451; --danger:#ff8a80;
+    --red:#b03a57; --fortified:#9a4d28;
+  }
+}
+
+* { box-sizing:border-box; margin:0; padding:0; }
+[hidden] { display:none !important; }
+html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+html.locked, html.locked body { overflow:hidden; }
+body {
+  font-family:-apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  background:var(--bg); color:var(--text); line-height:1.5;
+}
+button, input, textarea { font:inherit; color:inherit; }
+button { border:0; background:none; cursor:pointer; touch-action:manipulation; -webkit-tap-highlight-color:transparent; }
+:focus-visible { outline:3px solid var(--accent-ink); outline-offset:-1px; }
+[tabindex="-1"]:focus { outline:none; }
+
+/* ---- 一覧 ---- */
+.top {
+  position:sticky; top:0; z-index:2; display:flex; align-items:center; gap:10px;
+  max-width:560px; margin:0 auto; background:var(--bg);
+  padding:calc(8px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 8px max(16px, env(safe-area-inset-left));
+}
+.top h1 { font-size:20px; }
+.count { color:var(--muted); font-size:14px; font-variant-numeric:tabular-nums; }
+.textbtn { margin-left:auto; min-height:44px; padding:0 4px; color:var(--accent-ink); font-size:15px; font-weight:600; }
+main { max-width:560px; margin:0 auto; padding-bottom:calc(150px + env(safe-area-inset-bottom)); }
+.notice { margin:0 16px 10px; padding:10px 12px; border-radius:10px; background:var(--tint); font-size:13px; }
+
+.list { list-style:none; background:var(--surface); border-block:1px solid var(--line); }
+.list:empty { display:none; }
+.list li + li { border-top:1px solid var(--line); }
+.item { display:flex; gap:12px; width:100%; padding:14px 16px; text-align:left; scroll-margin:70px 0 160px; }
+.item:active { background:var(--tint); }
+.item.flash { animation:flash 1.4s ease-out; }
+@keyframes flash { from { background:var(--tint); } }
+.kind { display:flex; flex:0 0 46px; flex-direction:column; align-items:center; gap:4px; padding-top:2px; }
+.kind-label { color:var(--muted); font-size:11px; white-space:nowrap; }
+.body { display:block; flex:1; min-width:0; }
+.name { display:block; font-size:17px; font-weight:700; line-height:1.4; overflow-wrap:anywhere; }
+.meta { display:flex; flex-wrap:wrap; column-gap:12px; margin-top:2px; color:var(--muted); font-size:13px; }
+.meta span { min-width:0; overflow-wrap:anywhere; }
+.stats { display:flex; flex-wrap:wrap; align-items:center; column-gap:12px; margin-top:4px; font-size:14px; font-variant-numeric:tabular-nums; }
+.rating { color:var(--star); letter-spacing:1px; }
+.rating .rest { color:var(--off); }
+.unrated { color:var(--muted); font-size:13px; }
+.again { color:var(--accent-ink); font-size:13px; font-weight:700; }
+.memo {
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  margin-top:4px; color:var(--muted); font-size:14px; white-space:pre-line; overflow-wrap:anywhere;
+}
+.empty { padding:64px 24px; text-align:center; }
+.empty svg { width:54px; height:72px; margin-bottom:12px; }
+.empty-title { font-size:17px; font-weight:700; }
+.empty-text { margin-top:4px; color:var(--muted); font-size:14px; }
+
+/* ---- 親指で届く下部バー ---- */
+.dock {
+  position:fixed; left:0; right:0; bottom:0; z-index:3;
+  background:var(--surface); border-top:1px solid var(--line);
+  padding:10px max(16px, env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+}
+.dock > * { max-width:528px; margin-inline:auto; }
+.dock-row { display:flex; gap:8px; margin-bottom:8px; }
+.segmented { display:grid; flex:1; grid-template-columns:1fr 1fr; padding:3px; border-radius:12px; background:var(--bg); }
+.segmented button { min-height:40px; border-radius:9px; color:var(--muted); font-size:14px; font-weight:600; }
+.segmented button[aria-pressed="true"] { background:var(--raised); color:var(--text); box-shadow:0 1px 3px rgba(0,0,0,.2); }
+.filter { min-height:46px; padding:0 14px; border:1px solid var(--line); border-radius:12px; color:var(--muted); font-size:14px; font-weight:600; white-space:nowrap; }
+.filter[aria-pressed="true"] { border-color:var(--accent-ink); background:var(--tint); color:var(--accent-ink); }
+.primary { display:block; width:100%; min-height:52px; border-radius:14px; background:var(--accent); color:#fff; font-size:17px; font-weight:700; }
+.secondary { display:block; width:100%; min-height:52px; border:1px solid var(--line); border-radius:14px; background:var(--field); font-size:16px; font-weight:600; }
+.primary:active, .secondary:active { filter:brightness(.9); }
+
+/* ---- シート（登録・編集・バックアップ）と確認 ---- */
+.overlay {
+  position:fixed; left:0; right:0; top:var(--vv-top, 0px); height:var(--vv-height, 100%); z-index:10;
+  display:flex; flex-direction:column; justify-content:flex-end; background:rgba(12,6,12,.5);
+}
+.sheet {
+  display:flex; flex-direction:column; width:100%; max-width:560px; max-height:calc(100% - 20px - env(safe-area-inset-top));
+  margin:0 auto; border-radius:20px 20px 0 0; background:var(--surface); animation:rise .22s ease-out;
+}
+@keyframes rise { from { transform:translateY(100%); } }
+.sheet h2 { padding:14px 16px 10px; border-bottom:1px solid var(--line); font-size:17px; text-align:center; }
+.sheet-body { flex:1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain; -webkit-overflow-scrolling:touch; padding:16px; }
+.sheet-actions { display:flex; gap:10px; padding:10px 16px calc(10px + env(safe-area-inset-bottom)); border-top:1px solid var(--line); }
+.sheet-actions .secondary { flex:1; }
+.sheet-actions .primary { flex:2; }
+
+.field { margin-bottom:16px; }
+.label { display:block; margin-bottom:6px; color:var(--muted); font-size:13px; font-weight:600; }
+.label em { margin-left:6px; color:var(--accent-ink); font-style:normal; }
+.label small { margin-left:8px; font-size:12px; font-weight:400; }
+input[type="text"], input[type="date"], textarea {
+  display:block; width:100%; min-width:0; min-height:48px; padding:10px 12px;
+  border:1px solid var(--line); border-radius:12px; background:var(--field); font-size:16px;
+  -webkit-appearance:none; appearance:none;
+}
+input::-webkit-date-and-time-value { text-align:left; }
+textarea { resize:vertical; }
+input[aria-invalid="true"] { border-color:var(--danger); }
+.error { margin-top:4px; color:var(--danger); font-size:13px; }
+.pair { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px; }
+.chips { display:flex; flex-wrap:wrap; gap:6px; }
+.chip { display:inline-flex; align-items:center; gap:6px; min-height:44px; padding:0 11px; border:1px solid var(--line); border-radius:22px; background:var(--field); font-size:14px; }
+.chip i { width:12px; height:12px; border-radius:50%; box-shadow:inset 0 0 0 1px rgba(128,128,128,.45); }
+.chip[aria-pressed="true"] { border-color:var(--accent-ink); background:var(--tint); box-shadow:inset 0 0 0 1px var(--accent-ink); font-weight:700; }
+.stars { display:flex; gap:4px; }
+.stars button { width:52px; height:52px; color:var(--off); font-size:36px; line-height:1; }
+.stars button.on { color:var(--star); }
+.switch { display:flex; align-items:center; justify-content:space-between; width:100%; min-height:54px; margin-bottom:16px; padding:0 12px; border:1px solid var(--line); border-radius:12px; background:var(--field); font-size:16px; font-weight:600; }
+.knob { position:relative; width:51px; height:31px; border-radius:16px; background:var(--off); transition:background .15s; }
+.knob::after { content:""; position:absolute; top:2px; left:2px; width:27px; height:27px; border-radius:50%; background:#fff; box-shadow:0 1px 3px rgba(0,0,0,.35); transition:transform .15s; }
+.switch[aria-checked="true"] .knob { background:var(--accent); }
+.switch[aria-checked="true"] .knob::after { transform:translateX(20px); }
+.delete { display:block; width:100%; min-height:48px; color:var(--danger); font-weight:600; }
+.sheet-body p.lead { margin-bottom:16px; font-size:14px; }
+.sheet-body .secondary { margin-top:10px; }
+.sheet-body p.hint { margin-top:10px; color:var(--muted); font-size:13px; }
+
+.overlay.ask { z-index:20; padding:16px 16px calc(16px + env(safe-area-inset-bottom)); }
+.confirm { width:100%; max-width:528px; margin:0 auto; padding:20px 16px 16px; border-radius:20px; background:var(--surface); animation:rise .18s ease-out; }
+.confirm h2 { margin-bottom:4px; font-size:17px; }
+.confirm p { margin-bottom:16px; color:var(--muted); font-size:14px; overflow-wrap:anywhere; }
+.confirm-actions { display:flex; gap:10px; }
+.confirm-actions button { flex:1; }
+.confirm-actions .primary.danger { background:#b3261e; }
+
+.toast {
+  position:fixed; left:50%; bottom:calc(142px + env(safe-area-inset-bottom)); z-index:30;
+  width:max-content; max-width:calc(100% - 32px); transform:translateX(-50%);
+  padding:10px 16px; border-radius:22px; background:var(--text); color:var(--bg);
+  font-size:14px; font-weight:600; text-align:center; pointer-events:none; opacity:0; transition:opacity .2s;
+}
+.toast.show { opacity:1; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation:none !important; transition:none !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <h1>ワイン記録</h1>
+  <span class="count" id="count"></span>
+  <button type="button" class="textbtn" id="openBackup">バックアップ</button>
+</header>
+
+<main>
+  <noscript><p class="notice">JavaScriptが動かないと使えません。Safariなどのブラウザで開いてください。</p></noscript>
+  <p class="notice" id="notice" role="alert" hidden></p>
+  <ul class="list" id="list"></ul>
+  <div class="empty" id="empty" hidden>
+    <div id="emptyIcon"></div>
+    <p class="empty-title" id="emptyTitle"></p>
+    <p class="empty-text" id="emptyText"></p>
+  </div>
+</main>
+
+<nav class="dock" aria-label="一覧の操作">
+  <div class="dock-row">
+    <div class="segmented" role="group" aria-label="並び替え">
+      <button type="button" data-sort="newest" aria-pressed="true">新しい順</button>
+      <button type="button" data-sort="rating" aria-pressed="false">評価順</button>
+    </div>
+    <button type="button" class="filter" id="filter" aria-pressed="false">&#9829;&#xFE0E; また買いたい</button>
+  </div>
+  <button type="button" class="primary" id="add">＋ 記録する</button>
+</nav>
+
+<div class="overlay" id="formOverlay" hidden>
+  <form class="sheet" id="form" role="dialog" aria-modal="true" aria-labelledby="formTitle" tabindex="-1" novalidate autocomplete="off">
+    <h2 id="formTitle"></h2>
+    <div class="sheet-body">
+      <div class="field">
+        <label class="label" for="f-name">ワイン名<em>必須</em></label>
+        <input type="text" id="f-name" aria-describedby="e-name">
+        <p class="error" id="e-name" hidden></p>
+      </div>
+      <div class="field">
+        <span class="label">タイプ</span>
+        <div class="chips" id="chips" role="group" aria-label="タイプ"></div>
+      </div>
+      <div class="field">
+        <label class="label" for="f-region">国・産地</label>
+        <input type="text" id="f-region" placeholder="例：フランス ブルゴーニュ">
+      </div>
+      <div class="field">
+        <label class="label" for="f-grape">品種</label>
+        <input type="text" id="f-grape" placeholder="例：ピノ・ノワール">
+      </div>
+      <div class="pair">
+        <div class="field">
+          <label class="label" for="f-vintage">ヴィンテージ</label>
+          <input type="text" id="f-vintage" inputmode="numeric" placeholder="NVは空欄" aria-describedby="e-vintage">
+          <p class="error" id="e-vintage" hidden></p>
+        </div>
+        <div class="field">
+          <label class="label" for="f-price">価格（円）</label>
+          <input type="text" id="f-price" inputmode="numeric" placeholder="例：2500" aria-describedby="e-price">
+          <p class="error" id="e-price" hidden></p>
+        </div>
+      </div>
+      <div class="field">
+        <label class="label" for="f-date">飲んだ日</label>
+        <input type="date" id="f-date">
+      </div>
+      <div class="field">
+        <span class="label">評価<small>同じ星をもう一度押すと解除</small></span>
+        <div class="stars" id="stars" role="radiogroup" aria-label="評価"></div>
+      </div>
+      <button type="button" class="switch" id="again" role="switch" aria-checked="false">
+        <span>また買いたい</span><span class="knob" aria-hidden="true"></span>
+      </button>
+      <div class="field">
+        <label class="label" for="f-memo">メモ</label>
+        <textarea id="f-memo" rows="4" placeholder="香り、味わい、合わせた料理など"></textarea>
+      </div>
+      <button type="button" class="delete" id="delete">この記録を削除</button>
+    </div>
+    <div class="sheet-actions">
+      <button type="button" class="secondary" id="cancel">キャンセル</button>
+      <button type="submit" class="primary">保存する</button>
+    </div>
+  </form>
+</div>
+
+<div class="overlay" id="backupOverlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="backupTitle" tabindex="-1">
+    <h2 id="backupTitle">バックアップ</h2>
+    <div class="sheet-body">
+      <p class="lead">記録はこのブラウザの中だけに保存されます。ブラウザのデータを消すと戻せないので、ときどき書き出して保管してください。</p>
+      <button type="button" class="primary" id="export">JSONを書き出す</button>
+      <button type="button" class="secondary" id="import">JSONを読み込む</button>
+      <p class="hint">読み込んでも今の記録は残ります。同じ記録はファイルの内容で上書きします。</p>
+      <input type="file" id="file" accept=".json,application/json" hidden>
+    </div>
+    <div class="sheet-actions">
+      <button type="button" class="secondary" id="closeBackup">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay ask" id="askOverlay" hidden>
+  <div class="confirm" role="alertdialog" aria-modal="true" aria-labelledby="askTitle" aria-describedby="askText" tabindex="-1">
+    <h2 id="askTitle"></h2>
+    <p id="askText"></p>
+    <div class="confirm-actions">
+      <button type="button" class="secondary" id="askNo"></button>
+      <button type="button" class="primary" id="askYes"></button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+'use strict';
+
+const KEY = 'wine-log:v1';
+const TYPES = [
+  // [保存する値, 入力欄の表示, 一覧の表示]
+  ['red', '赤', '赤'],
+  ['white', '白', '白'],
+  ['rose', 'ロゼ', 'ロゼ'],
+  ['orange', 'オレンジ', 'オレンジ'],
+  ['sparkling', 'スパークリング', '泡'],
+  ['fortified', '酒精強化', '酒精強化'],
+  ['other', 'その他', 'その他'],
+];
+const typeOf = key => TYPES.find(t => t[0] === key);
+const $ = selector => document.querySelector(selector);
+
+let wines = [];
+let canSave = true;
+let sortMode = 'newest';
+let onlyAgain = false;
+
+/* ---------- データ ---------- */
+const newId = () => Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+const str = v => (typeof v === 'string' ? v : '');
+const int = (v, min, max) => (Number.isInteger(v) && v >= min && v <= max ? v : null);
+
+// 読み込んだ1件を、アプリが扱える形にそろえる
+function normalize(r) {
+  if (!r || typeof r !== 'object' || !str(r.name).trim()) return null;
+  const createdAt = str(r.createdAt) || new Date().toISOString();
+  return {
+    id: str(r.id) || newId(),
+    name: str(r.name).trim(),
+    type: typeOf(r.type) ? r.type : '',
+    region: str(r.region),
+    grape: str(r.grape),
+    vintage: int(r.vintage, 1700, 2100),
+    price: int(r.price, 0, 100000000),
+    date: /^\d{4}-\d{2}-\d{2}$/.test(str(r.date)) ? r.date : '',
+    rating: int(r.rating, 1, 5) || 0,
+    repeat: r.repeat === true,
+    memo: str(r.memo),
+    createdAt,
+    updatedAt: str(r.updatedAt) || createdAt,
+  };
+}
+
+function parseStored(raw) {
+  const data = JSON.parse(raw);
+  if (!data || !Array.isArray(data.wines)) throw new Error('unknown format');
+  return data.wines.map(normalize).filter(Boolean);
+}
+
+function showNotice(message) {
+  $('#notice').textContent = message;
+  $('#notice').hidden = false;
+}
+
+function load() {
+  const unavailable = 'この画面では記録を保存できません。閉じると消えます。プライベートブラウズやプレビュー表示でないか確認してください。';
+  let raw;
+  try {
+    raw = localStorage.getItem(KEY);
+    if (raw === null) {
+      localStorage.setItem(KEY + ':test', '1');
+      localStorage.removeItem(KEY + ':test');
+      return;
+    }
+  } catch (e) {
+    canSave = false;
+    showNotice(unavailable);
+    return;
+  }
+  try {
+    wines = parseStored(raw);
+  } catch (e) {
+    // 壊れたデータは上書きする前に別の場所へ退避する
+    try {
+      localStorage.setItem(KEY + ':broken-' + Date.now(), raw);
+      showNotice('保存データを読み込めませんでした。元のデータは消さずに残してあります。');
+    } catch (e2) {
+      canSave = false;
+      showNotice('保存データを読み込めませんでした。上書きを防ぐため、保存を止めています。');
+    }
+  }
+}
+
+// 別のタブでの変更を消さないよう、保存の直前に最新の内容を読み直してから反映する
+function commit(change) {
+  let base = wines;
+  if (canSave) {
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (raw !== null) base = parseStored(raw);
+    } catch (e) { /* 読めないときは画面上の内容を基準にする */ }
+  }
+  const next = change(base.slice());
+  if (canSave) {
+    try {
+      localStorage.setItem(KEY, JSON.stringify({ version: 1, wines: next }));
+    } catch (e) {
+      return false;
+    }
+  }
+  wines = next;
+  return true;
+}
+
+/* ---------- 表示 ---------- */
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+const GLASS = {
+  wine:  { bowl: 'M5.5 2h13c.9 8.2-.4 15.500-6.5 15.500S4.600 10.200 5.500 2z', fill: 'M5.300 8h13.400c-.1 5.800-2.300 9.500-6.700 9.500S5.400 13.800 5.300 8z', stem: 17.5 },
+  flute: { bowl: 'M8.500 2h7c.7 8.500-.2 17-3.5 17S7.800 10.500 8.500 2z', fill: 'M8.300 6h7.400c.1 6.800-1 13-3.700 13S8.200 12.800 8.300 6z', stem: 19 },
+  port:  { bowl: 'M7.500 7h9c1 5.500-.1 11-4.5 11S6.500 12.500 7.500 7z', fill: 'M7.300 11h9.400c-.2 4.200-1.700 7-4.700 7s-4.5-2.8-4.7-7z', stem: 18 },
+};
+
+// タイプごとの色を入れたグラス（固定のSVGのみで、入力内容は含まない）
+function glass(type) {
+  const g = type === 'sparkling' ? GLASS.flute : type === 'fortified' ? GLASS.port : GLASS.wine;
+  const liquid = type ? `<path d="${g.fill}" style="fill:var(--${type})"/>` : '';
+  const bubbles = type === 'sparkling'
+    ? '<g fill="#fff"><circle cx="11.2" cy="15.5" r="1"/><circle cx="13" cy="12" r=".8"/><circle cx="11.4" cy="8.8" r=".7"/></g>'
+    : '';
+  return `<svg viewBox="0 0 24 32" width="30" height="40" aria-hidden="true">${liquid}${bubbles}` +
+    `<path d="${g.bowl}M12 ${g.stem}V29M7 29h10" style="fill:none;stroke:var(--muted);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round"/></svg>`;
+}
+
+const pad = n => String(n).padStart(2, '0');
+function today() {
+  const d = new Date();
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+function shortDate(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  return y === new Date().getFullYear() ? `${m}/${d}` : `${y}/${m}/${d}`;
+}
+
+const byNewest = (a, b) => b.date.localeCompare(a.date) || b.createdAt.localeCompare(a.createdAt);
+const byRating = (a, b) => b.rating - a.rating || byNewest(a, b);   // 未評価(0)は最後
+
+function row(w) {
+  const button = el('button', 'item');
+  button.type = 'button';
+  button.dataset.id = w.id;
+
+  const kind = el('span', 'kind');
+  kind.innerHTML = glass(w.type);
+  const type = typeOf(w.type);
+  if (type) kind.append(el('span', 'kind-label', type[2]));
+
+  const body = el('span', 'body');
+  body.append(el('span', 'name', w.name));
+
+  const details = [w.region, w.grape, w.vintage ? String(w.vintage) : ''].filter(Boolean);
+  if (details.length) {
+    const meta = el('span', 'meta');
+    details.forEach(d => meta.append(el('span', '', d)));
+    body.append(meta);
+  }
+
+  const stats = el('span', 'stats');
+  if (w.rating) {
+    const stars = el('span', 'rating', '★'.repeat(w.rating));
+    stars.append(el('span', 'rest', '★'.repeat(5 - w.rating)));
+    stars.setAttribute('role', 'img');
+    stars.setAttribute('aria-label', `評価 5段階中${w.rating}`);
+    stats.append(stars);
+  } else {
+    stats.append(el('span', 'unrated', '未評価'));
+  }
+  if (w.price !== null) stats.append(el('span', '', '¥' + w.price.toLocaleString('ja-JP')));
+  if (w.date) stats.append(el('span', '', shortDate(w.date)));
+  if (w.repeat) stats.append(el('span', 'again', '♥︎ また買いたい'));
+  body.append(stats);
+
+  if (w.memo.trim()) body.append(el('span', 'memo', w.memo.trim()));
+
+  button.append(kind, body);
+  button.addEventListener('click', () => openForm(wines.find(x => x.id === w.id) || w));
+  const li = el('li');
+  li.append(button);
+  return li;
+}
+
+function render() {
+  const shown = wines
+    .filter(w => !onlyAgain || w.repeat)
+    .sort(sortMode === 'rating' ? byRating : byNewest);
+
+  $('#count').textContent = onlyAgain ? `${shown.length} / ${wines.length}件` : `${wines.length}件`;
+  $('#list').replaceChildren(...shown.map(row));
+
+  $('#empty').hidden = shown.length > 0;
+  if (!shown.length) {
+    const filtered = onlyAgain && wines.length > 0;
+    $('#emptyTitle').textContent = filtered ? '「また買いたい」の記録はありません' : 'まだ記録がありません';
+    $('#emptyText').textContent = filtered
+      ? '記録の編集画面で「また買いたい」をオンにすると、ここに出ます。'
+      : '下の「記録する」から、最初の1本を登録できます。';
+  }
+}
+
+function reveal(id) {
+  const node = [...$('#list').querySelectorAll('.item')].find(n => n.dataset.id === id);
+  if (!node) return;
+  node.scrollIntoView({ block: 'nearest' });
+  node.classList.add('flash');
+}
+
+let toastTimer;
+function toast(message) {
+  $('#toast').textContent = message;
+  $('#toast').classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => $('#toast').classList.remove('show'), 2600);
+}
+
+/* ---------- 重なる画面の開閉 ---------- */
+const layers = [];
+const page = [$('.top'), $('main'), $('.dock')];
+
+function syncLayers() {
+  const top = layers.length ? layers[layers.length - 1].overlay : null;
+  page.forEach(node => { node.inert = !!top; });
+  layers.forEach(l => { l.overlay.inert = l.overlay !== top; });
+  document.documentElement.classList.toggle('locked', !!top);
+}
+function openLayer(overlay) {
+  if (layers.some(l => l.overlay === overlay)) return;
+  layers.push({ overlay, back: document.activeElement });
+  $('#toast').classList.remove('show');
+  overlay.hidden = false;
+  syncLayers();
+  overlay.firstElementChild.focus({ preventScroll: true });
+}
+function closeLayer(overlay) {
+  const index = layers.findIndex(l => l.overlay === overlay);
+  if (index < 0) return;
+  const [layer] = layers.splice(index, 1);
+  overlay.hidden = true;
+  overlay.inert = false;
+  syncLayers();
+  if (layer.back && layer.back !== document.body && layer.back.isConnected) {
+    layer.back.focus({ preventScroll: true });
+  }
+}
+const blur = () => document.activeElement && document.activeElement.blur();
+
+let answer = null;
+function ask({ title, message, yes, no = 'キャンセル', danger = false }) {
+  blur();
+  $('#askTitle').textContent = title;
+  $('#askText').textContent = message;
+  $('#askYes').textContent = yes;
+  $('#askYes').classList.toggle('danger', danger);
+  $('#askNo').textContent = no || '';
+  $('#askNo').hidden = !no;
+  openLayer($('#askOverlay'));
+  return new Promise(resolve => {
+    answer = value => {
+      answer = null;
+      closeLayer($('#askOverlay'));
+      resolve(value);
+    };
+  });
+}
+$('#askYes').addEventListener('click', () => answer && answer(true));
+$('#askNo').addEventListener('click', () => answer && answer(false));
+
+/* ---------- 登録・編集 ---------- */
+const input = {
+  name: $('#f-name'), region: $('#f-region'), grape: $('#f-grape'),
+  vintage: $('#f-vintage'), price: $('#f-price'), date: $('#f-date'), memo: $('#f-memo'),
+};
+let editing = null;
+let picked = { type: '', rating: 0, repeat: false };
+let pristine = '';
+
+TYPES.forEach(([key, label]) => {
+  const chip = el('button', 'chip');
+  chip.type = 'button';
+  chip.dataset.type = key;
+  const dot = el('i');
+  dot.style.background = `var(--${key})`;
+  chip.append(dot, label);
+  chip.addEventListener('click', () => {
+    picked.type = picked.type === key ? '' : key;
+    paintPickers();
+  });
+  $('#chips').append(chip);
+});
+[1, 2, 3, 4, 5].forEach(n => {
+  const star = el('button', '', '★');
+  star.type = 'button';
+  star.setAttribute('role', 'radio');
+  star.setAttribute('aria-label', `星${n}`);
+  star.addEventListener('click', () => {
+    picked.rating = picked.rating === n ? 0 : n;
+    paintPickers();
+  });
+  $('#stars').append(star);
+});
+$('#again').addEventListener('click', () => {
+  picked.repeat = !picked.repeat;
+  paintPickers();
+});
+
+function paintPickers() {
+  document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.type === picked.type));
+  [...$('#stars').children].forEach((s, i) => {
+    s.classList.toggle('on', i < picked.rating);
+    s.setAttribute('aria-checked', i + 1 === picked.rating);
+  });
+  $('#again').setAttribute('aria-checked', picked.repeat);
+}
+
+const snapshot = () => JSON.stringify([Object.values(input).map(i => i.value), picked]);
+
+function setError(field, message) {
+  const note = $('#e-' + field.id.slice(2));
+  field.toggleAttribute('aria-invalid', false);
+  if (message) field.setAttribute('aria-invalid', 'true');
+  note.textContent = message;
+  note.hidden = !message;
+}
+[input.name, input.vintage, input.price].forEach(f => f.addEventListener('input', () => setError(f, '')));
+
+function openForm(wine) {
+  editing = wine || null;
+  $('#formTitle').textContent = wine ? '記録を編集' : '新しい記録';
+  input.name.value = wine ? wine.name : '';
+  input.region.value = wine ? wine.region : '';
+  input.grape.value = wine ? wine.grape : '';
+  input.vintage.value = wine && wine.vintage !== null ? wine.vintage : '';
+  input.price.value = wine && wine.price !== null ? wine.price : '';
+  input.date.value = wine ? wine.date : today();
+  input.memo.value = wine ? wine.memo : '';
+  picked = wine
+    ? { type: wine.type, rating: wine.rating, repeat: wine.repeat }
+    : { type: '', rating: 0, repeat: false };
+  paintPickers();
+  [input.name, input.vintage, input.price].forEach(f => setError(f, ''));
+  $('#delete').hidden = !wine;
+  pristine = snapshot();
+  openLayer($('#formOverlay'));
+  $('#form .sheet-body').scrollTop = 0;
+}
+
+// 全角数字・カンマ・「円」が混ざっていても受け付ける。空欄は null、数字でなければ NaN
+function toNumber(text) {
+  const s = text.normalize('NFKC').replace(/[,\s¥円年]/g, '');
+  if (!s) return null;
+  return /^\d+$/.test(s) ? Number(s) : NaN;
+}
+
+$('#form').addEventListener('submit', event => {
+  event.preventDefault();
+  const name = input.name.value.trim();
+  const vintage = toNumber(input.vintage.value);
+  const price = toNumber(input.price.value);
+
+  const problems = [
+    [input.name, name ? '' : 'ワイン名を入力してください'],
+    [input.vintage, vintage === null || (vintage >= 1700 && vintage <= new Date().getFullYear()) ? '' : '西暦4桁で入力'],
+    [input.price, price === null || price <= 100000000 ? '' : '数字で入力'],
+  ];
+  problems.forEach(([field, message]) => setError(field, message));
+  const first = problems.find(p => p[1]);
+  if (first) {
+    first[0].focus();
+    first[0].scrollIntoView({ block: 'center' });
+    return;
+  }
+
+  const now = new Date().toISOString();
+  const record = {
+    id: editing ? editing.id : newId(),
+    name,
+    type: picked.type,
+    region: input.region.value.trim(),
+    grape: input.grape.value.trim(),
+    vintage,
+    price,
+    date: input.date.value,
+    rating: picked.rating,
+    repeat: picked.repeat,
+    memo: input.memo.value.trim(),
+    createdAt: editing ? editing.createdAt : now,
+    updatedAt: now,
+  };
+  const saved = commit(list => {
+    const i = list.findIndex(w => w.id === record.id);
+    if (i < 0) list.push(record); else list[i] = record;
+    return list;
+  });
+  if (!saved) {
+    toast('保存できませんでした。端末の空き容量を確認してください');
+    return;
+  }
+  blur();
+  closeLayer($('#formOverlay'));
+  render();
+  toast(onlyAgain && !record.repeat ? '保存しました（絞り込み中は表示されません）' : '保存しました');
+  reveal(record.id);
+});
+
+async function cancelForm() {
+  blur();
+  if (snapshot() !== pristine) {
+    const discard = await ask({ title: '入力を破棄しますか？', message: '保存していない内容は消えます。', yes: '破棄する', no: '入力に戻る', danger: true });
+    if (!discard) return;
+  }
+  closeLayer($('#formOverlay'));
+}
+
+$('#delete').addEventListener('click', async () => {
+  const { id, name } = editing;
+  const ok = await ask({ title: 'この記録を削除しますか？', message: `「${name}」を削除します。元に戻せません。`, yes: '削除する', danger: true });
+  if (!ok) return;
+  if (!commit(list => list.filter(w => w.id !== id))) {
+    toast('削除できませんでした');
+    return;
+  }
+  closeLayer($('#formOverlay'));
+  render();
+  toast('削除しました');
+});
+
+// キーボードの「改行」で勝手に保存されないようにする（日本語の変換確定は邪魔しない）
+$('#form').addEventListener('keydown', event => {
+  if (event.key !== 'Enter' || event.target.tagName !== 'INPUT') return;
+  if (event.isComposing || event.keyCode === 229) return;
+  event.preventDefault();
+  event.target.blur();
+});
+
+/* ---------- バックアップ ---------- */
+function download(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
+}
+
+function exportFile() {
+  if (!wines.length) {
+    toast('書き出す記録がまだありません');
+    return;
+  }
+  const filename = `wine-log-${today()}.json`;
+  const json = JSON.stringify({ app: 'wine-log', version: 1, exportedAt: new Date().toISOString(), wines }, null, 2);
+  const blob = new Blob([json], { type: 'application/json' });
+  // ホーム画面から開いたiPhoneではダウンロードが扱いにくいので、共有シートを使う
+  const standalone = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+  if (standalone && navigator.canShare) {
+    const file = new File([blob], filename, { type: blob.type });
+    if (navigator.canShare({ files: [file] })) {
+      navigator.share({ files: [file] }).catch(e => { if (e.name !== 'AbortError') download(blob, filename); });
+      return;
+    }
+  }
+  download(blob, filename);
+}
+
+async function importFile(file) {
+  const fail = message => ask({ title: '読み込めませんでした', message, yes: '閉じる', no: null });
+  let list;
+  try {
+    const data = JSON.parse((await file.text()).replace(/^﻿/, ''));
+    list = data.wines;
+    if (!Array.isArray(list)) throw new Error('unknown format');
+  } catch (e) {
+    await fail('このアプリで書き出したJSONファイルを選んでください。');
+    return;
+  }
+  const incoming = [...new Map(list.map(normalize).filter(Boolean).map(w => [w.id, w])).values()];
+  if (!incoming.length) {
+    await fail('ファイルに読み込める記録がありません。');
+    return;
+  }
+  const have = new Set(wines.map(w => w.id));
+  const over = incoming.filter(w => have.has(w.id)).length;
+  const added = incoming.length - over;
+  const skipped = list.length - incoming.length;
+  const ok = await ask({
+    title: `${incoming.length}件を読み込みますか？`,
+    message: `追加${added}件、上書き${over}件です。ほかの記録はそのまま残ります。` + (skipped ? `読み込めない${skipped}件は除きます。` : ''),
+    yes: '読み込む',
+  });
+  if (!ok) return;
+  if (!commit(current => [...new Map([...current, ...incoming].map(w => [w.id, w])).values()])) {
+    await fail('保存できませんでした。端末の空き容量を確認してください。');
+    return;
+  }
+  closeLayer($('#backupOverlay'));
+  render();
+  toast(`追加${added}件、上書き${over}件を読み込みました`);
+}
+
+/* ---------- 操作 ---------- */
+$('#add').addEventListener('click', () => openForm(null));
+$('#cancel').addEventListener('click', cancelForm);
+$('#openBackup').addEventListener('click', () => openLayer($('#backupOverlay')));
+$('#closeBackup').addEventListener('click', () => closeLayer($('#backupOverlay')));
+$('#export').addEventListener('click', exportFile);
+$('#import').addEventListener('click', () => $('#file').click());
+$('#file').addEventListener('change', event => {
+  const file = event.target.files[0];
+  event.target.value = '';
+  if (file) importFile(file);
+});
+
+document.querySelectorAll('[data-sort]').forEach(button => {
+  button.addEventListener('click', () => {
+    sortMode = button.dataset.sort;
+    document.querySelectorAll('[data-sort]').forEach(b => b.setAttribute('aria-pressed', b === button));
+    render();
+    window.scrollTo(0, 0);
+  });
+});
+$('#filter').addEventListener('click', () => {
+  onlyAgain = !onlyAgain;
+  $('#filter').setAttribute('aria-pressed', onlyAgain);
+  render();
+  window.scrollTo(0, 0);
+});
+
+// シートの外側をタップしたら閉じる
+$('#formOverlay').addEventListener('click', e => { if (e.target === e.currentTarget) cancelForm(); });
+$('#backupOverlay').addEventListener('click', e => { if (e.target === e.currentTarget) closeLayer(e.currentTarget); });
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Escape' || !layers.length) return;
+  const top = layers[layers.length - 1].overlay;
+  if (top.id === 'askOverlay') { if (answer) answer(false); }
+  else if (top.id === 'formOverlay') cancelForm();
+  else closeLayer(top);
+});
+
+window.addEventListener('storage', e => {
+  if (e.key !== KEY || e.newValue === null) return;
+  try { wines = parseStored(e.newValue); render(); } catch (err) { /* 次の保存時に読み直す */ }
+});
+
+// iPhoneのキーボードが出ても「保存する」が隠れないように、シートの高さを合わせる
+const viewport = window.visualViewport;
+if (viewport) {
+  const fit = () => {
+    const style = document.documentElement.style;
+    if (viewport.scale > 1.01) {
+      style.removeProperty('--vv-top');
+      style.removeProperty('--vv-height');
+      return;
+    }
+    style.setProperty('--vv-top', viewport.offsetTop + 'px');
+    style.setProperty('--vv-height', viewport.height + 'px');
+  };
+  viewport.addEventListener('resize', () => {
+    fit();
+    const active = document.activeElement;
+    if (active && active.closest('.sheet-body')) active.scrollIntoView({ block: 'nearest' });
+  });
+  viewport.addEventListener('scroll', fit);
+  fit();
+}
+document.addEventListener('touchstart', () => {}, { passive: true }); // iOSで押下中の色を出す
+
+$('#emptyIcon').innerHTML = glass('red');
+load();
+render();
+})();
+</script>
+</body>
+</html>
